@@ -1,0 +1,4 @@
+# Ignore downloaded datasets
+flower_photos/
+datasets/
+*.tgz
